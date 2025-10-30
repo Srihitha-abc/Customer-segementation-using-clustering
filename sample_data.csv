@@ -1,0 +1,31 @@
+customer_id,age,gender,job_type,daily_social_media_time,social_platform_preference,work_hours_per_day,actual_productivity_score,stress_level,sleep_hours,weekly_offline_hours
+1,25,Female,Software Engineer,4.5,Instagram,8,7.2,6,7,15
+2,32,Male,Marketing Manager,2.1,LinkedIn,9,8.5,4,8,25
+3,28,Female,Graphic Designer,6.8,Facebook,7,6.8,8,6,8
+4,45,Male,Project Manager,1.5,Twitter,10,9.1,3,7.5,30
+5,22,Female,Student,8.2,TikTok,6,5.5,9,5.5,5
+6,38,Male,Data Analyst,3.2,LinkedIn,8,7.8,5,7,20
+7,29,Female,Content Creator,7.5,Instagram,6,6.2,7,6.5,10
+8,35,Male,Consultant,2.8,Twitter,9,8.2,4,8,22
+9,26,Female,UX Designer,5.1,Pinterest,8,7.5,6,7,18
+10,41,Male,Executive,1.2,LinkedIn,11,9.3,2,8,35
+11,24,Female,Marketing Coordinator,6.2,Snapchat,7,6.8,7,6,12
+12,33,Male,Developer,3.8,Reddit,8,7.9,5,7.5,18
+13,27,Female,Teacher,4.1,Facebook,8,7.1,6,7.5,20
+14,36,Male,Sales Manager,2.5,LinkedIn,9,8.1,4,8,25
+15,23,Female,Intern,9.1,TikTok,5,4.8,9,5,3
+16,39,Male,Architect,2.2,Twitter,9,8.4,3,7.5,28
+17,30,Female,HR Specialist,3.9,Instagram,8,7.3,5,7,16
+18,34,Male,Financial Analyst,2.7,LinkedIn,8,8.0,4,8,22
+19,25,Female,Journalist,5.8,Twitter,7,6.9,7,6.5,14
+20,42,Male,Doctor,1.8,LinkedIn,10,9.0,3,7.5,32
+21,28,Female,Photographer,6.5,Instagram,6,6.5,7,6.5,11
+22,31,Male,Engineer,3.1,Reddit,8,7.7,5,7.5,19
+23,26,Female,Writer,4.8,Facebook,7,6.7,6,7,17
+24,37,Male,Manager,2.4,LinkedIn,9,8.3,4,8,26
+25,24,Female,Artist,7.8,Pinterest,5,5.8,8,6,9
+26,35,Male,Lawyer,2.1,Twitter,10,8.8,3,7.5,30
+27,29,Female,Nurse,3.6,Instagram,8,7.4,5,7,18
+28,33,Male,Accountant,2.9,LinkedIn,8,7.8,4,8,24
+29,27,Female,Social Worker,4.2,Facebook,8,7.0,6,7,19
+30,40,Male,Director,1.5,LinkedIn,10,9.2,2,8,35

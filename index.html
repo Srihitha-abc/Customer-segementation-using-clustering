@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Detox Customer Segmentation</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.3.0/papaparse.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🧘 Digital Detox Customer Segmentation</h1>
+            <p>Analyze customer behavior patterns to create personalized digital detox strategies</p>
+        </header>
+
+        <main>
+            <div class="upload-section">
+                <div class="upload-box">
+                    <h2>📊 Upload Your Dataset</h2>
+                    <p>Upload a CSV file containing customer digital behavior data</p>
+                    <div class="file-upload-area">
+                        <input type="file" id="fileInput" accept=".csv" />
+                        <label for="fileInput" class="file-upload-label">
+                            <span class="upload-icon">📁</span>
+                            <span class="upload-text">Choose CSV File</span>
+                            <span class="upload-hint">or drag and drop here</span>
+                        </label>
+                        <div id="fileInfo" class="file-info" style="display: none;"></div>
+                    </div>
+                    <button id="uploadBtn" onclick="processData()">Process Data</button>
+                    <button id="sampleBtn" onclick="loadSampleData()" style="margin-left: 10px; background: #38b2ac; color: white; border: none; padding: 15px 30px; border-radius: 50px; cursor: pointer;">Use Sample Data</button>
+                </div>
+            </div>
+
+            <div class="results-section" id="resultsSection" style="display: none;">
+                <div class="analysis-tabs">
+                    <button class="tab-btn active" onclick="showTab('overview')">Overview</button>
+                    <button class="tab-btn" onclick="showTab('clusters')">Clusters</button>
+                    <button class="tab-btn" onclick="showTab('strategies')">Strategies</button>
+                    <button class="tab-btn" onclick="showTab('download')">Download</button>
+                </div>
+
+                <div id="overview" class="tab-content active">
+                    <h3>📈 Analysis Overview</h3>
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <h4>Total Customers</h4>
+                            <span id="totalCustomers">-</span>
+                        </div>
+                        <div class="stat-card">
+                            <h4>Clusters Found</h4>
+                            <span id="clusterCount">-</span>
+                        </div>
+                        <div class="stat-card">
+                            <h4>Features Analyzed</h4>
+                            <span id="featureCount">-</span>
+                        </div>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="clusterChart"></canvas>
+                    </div>
+                </div>
+
+                <div id="clusters" class="tab-content">
+                    <h3>🎯 Cluster Analysis</h3>
+                    <div id="clusterDetails"></div>
+                </div>
+
+                <div id="strategies" class="tab-content">
+                    <h3>💡 Digital Detox Strategies</h3>
+                    <div id="strategiesContent"></div>
+                </div>
+
+                <div id="download" class="tab-content">
+                    <h3>📥 Download Results</h3>
+                    <p>Download your processed dataset with cluster assignments and personalized strategies</p>
+                    <button id="downloadBtn" onclick="downloadResults()">Download CSV</button>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p> Digital Detox Segmentation Tool</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
